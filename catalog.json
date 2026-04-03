@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "tools": [
+    {
+      "id": "filesystem",
+      "name": "Filesystem",
+      "description": "Read, write, search, and manage files and directories",
+      "package": "@modelcontextprotocol/server-filesystem",
+      "mode": "npx",
+      "env_required": [],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "category": "system"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "description": "Manage repositories, issues, pull requests, and workflows",
+      "package": "@modelcontextprotocol/server-github",
+      "mode": "npx",
+      "env_required": ["GITHUB_PERSONAL_ACCESS_TOKEN"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/github",
+      "category": "developer"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "description": "Git operations — clone, commit, diff, log, branch management",
+      "package": "mcp-server-git",
+      "mode": "uvx",
+      "env_required": [],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+      "category": "developer"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "description": "Send messages, manage channels, search conversations",
+      "package": "@modelcontextprotocol/server-slack",
+      "mode": "npx",
+      "env_required": ["SLACK_BOT_TOKEN", "SLACK_TEAM_ID"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack",
+      "category": "communication"
+    },
+    {
+      "id": "postgres",
+      "name": "PostgreSQL",
+      "description": "Query and inspect PostgreSQL databases",
+      "package": "@modelcontextprotocol/server-postgres",
+      "mode": "npx",
+      "env_required": ["POSTGRESQL_URI"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres",
+      "category": "database"
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "description": "Query and manage SQLite databases",
+      "package": "mcp-server-sqlite",
+      "mode": "uvx",
+      "env_required": [],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
+      "category": "database"
+    },
+    {
+      "id": "puppeteer",
+      "name": "Puppeteer",
+      "description": "Browser automation — navigate, screenshot, interact with web pages",
+      "package": "@modelcontextprotocol/server-puppeteer",
+      "mode": "npx",
+      "env_required": [],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer",
+      "category": "web"
+    },
+    {
+      "id": "fetch",
+      "name": "Web Fetch",
+      "description": "Fetch web pages and convert to readable text or markdown",
+      "package": "mcp-server-fetch",
+      "mode": "uvx",
+      "env_required": [],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+      "category": "web"
+    },
+    {
+      "id": "brave-search",
+      "name": "Brave Search",
+      "description": "Web and local search via the Brave Search API",
+      "package": "@modelcontextprotocol/server-brave-search",
+      "mode": "npx",
+      "env_required": ["BRAVE_API_KEY"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search",
+      "category": "web"
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "description": "Persistent knowledge graph for storing and retrieving information",
+      "package": "@modelcontextprotocol/server-memory",
+      "mode": "npx",
+      "env_required": [],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+      "category": "system"
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps",
+      "description": "Geocoding, directions, place search, and elevation data",
+      "package": "@modelcontextprotocol/server-google-maps",
+      "mode": "npx",
+      "env_required": ["GOOGLE_MAPS_API_KEY"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps",
+      "category": "data"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "description": "Send messages, manage channels, read server info on Discord",
+      "package": "@autonet-code/mcp-discord",
+      "mode": "npx",
+      "env_required": ["DISCORD_TOKEN"],
+      "homepage": "https://github.com/autonet-code/discord",
+      "category": "communication"
+    },
+    {
+      "id": "everything",
+      "name": "Everything",
+      "description": "Reference MCP server for testing — exposes sample tools, resources, and prompts",
+      "package": "@modelcontextprotocol/server-everything",
+      "mode": "npx",
+      "env_required": [],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
+      "category": "testing"
+    },
+    {
+      "id": "sequential-thinking",
+      "name": "Sequential Thinking",
+      "description": "Dynamic problem-solving through structured thought sequences with branching and revision",
+      "package": "@modelcontextprotocol/server-sequential-thinking",
+      "mode": "npx",
+      "env_required": [],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+      "category": "reasoning"
+    },
+    {
+      "id": "autonet-web",
+      "name": "Autonet Web",
+      "description": "Control a real Chrome browser — navigate, click, type, screenshot via CDP",
+      "package": "@autonet-code/web",
+      "mode": "npx",
+      "env_required": [],
+      "homepage": "https://github.com/autonet-code/web",
+      "category": "web"
+    }
+  ]
+}
